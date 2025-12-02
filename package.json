@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-mcp",
+  "name": "@iflow-mcp/obsidian-mcp",
   "version": "1.0.6",
   "description": "MCP server for AI assistants to interact with Obsidian vaults",
   "type": "module",
@@ -26,10 +26,10 @@
     "zod-to-json-schema": "^3.24.1"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@modelcontextprotocol/sdk": "^1.23.0",
+    "@types/bun": "latest",
     "@types/node": "^20.0.0",
-    "typescript": "^5.0.0",
-    "@types/bun": "latest"
+    "typescript": "^5.0.0"
   },
   "scripts": {
     "build": "bun build ./src/main.ts --outdir build --target node && chmod +x build/main.js",
